@@ -1,0 +1,6 @@
+cd "Basket Trading"
+git init
+git add .
+git commit -m "Initial commit: Basket Trading with Bayesian Optimization"
+git remote add origin https://github.com/digantk31/Basket-Trading.git
+git push -u origin main

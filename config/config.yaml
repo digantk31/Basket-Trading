@@ -1,0 +1,26 @@
+# Data Configuration
+data:
+  tickers: ['XLF', 'XLK', 'XLE', 'XLV', 'XLI']
+  start_date: '2018-01-01'
+  end_date: '2024-01-01'
+  train_ratio: 0.7
+
+# Strategy Configuration  
+strategy:
+  entry_threshold: 2.0
+  exit_threshold: 0.5
+  stop_loss: 3.0
+  lookback_period: 20
+  transaction_cost: 0.001
+
+# Bayesian Optimization Configuration
+optimizer:
+  n_calls: 100
+  n_random_starts: 20
+  objective: 'sharpe'
+  random_state: 42
+
+# Walk-Forward Configuration
+walk_forward:
+  in_sample_size: 252
+  out_sample_size: 63
