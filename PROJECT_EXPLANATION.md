@@ -210,8 +210,6 @@ Walk-Forward: |--Train--|--Test--|
               (Multiple rolling windows, more reliable!)
 ```
 
-**Your project:** 19 rolling windows, each training on 1 year and testing on 3 months.
-
 ---
 
 # Part 2: How The Code Works
