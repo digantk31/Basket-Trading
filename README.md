@@ -486,4 +486,8 @@ MIT License
 
 ## 👨‍💻 Author
 
+Digant Kathiriya
+
+---
+
 Built with ❤️ using Python and Bayesian Optimization
